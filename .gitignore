@@ -1,0 +1,20 @@
+node_modules
+dist
+.DS_Store
+.env
+.env.*
+.pnpm-store
+
+*.tsbuildinfo
+
+# Runtime media kept outside GitHub; the app reads video from a configurable remote URL
+/public/videos/
+/public/audio/
+
+# Local/generated media artifacts at the repository root that are not used by the app at runtime
+/frame-*.jpg
+/test-clean*.mp4
+/test-clean*-frame.jpg
+/audio.wav
+/clean-video.mp4
+/House.of.Cards.2013.S01E01.2160p.mp4
